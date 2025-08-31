@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Emprende Panamá - Filamentos 3D Reciclados</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="description" content="Transformamos botellas plásticas en filamentos para impresión 3D. Solución sostenible y económica para Panamá.">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-recycle"></i>
+                <span>Eco Emprende Panamá</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#nosotros">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Transformamos Plástico en Oportunidades</h1>
+            <p>Botellas recicladas → Filamentos 3D de alta calidad → Futuro sostenible</p>
+            <p class="hero-subtitle">Precio especial de lanzamiento: <strong>$22 por bobina de 1kg</strong></p>
+            <button class="cta-button">Comprar Ahora</button>
+        </div>
+    </section>
+
+    <!-- Misión -->
+    <section class="mission">
+        <div class="container">
+            <h2>Nuestra Misión</h2>
+            <p class="mission-text">
+                Reducir la contaminación por plástico en Panamá mediante la transformación de botellas recicladas 
+                en filamentos para impresión 3D, creando un modelo de economía circular que beneficia al medio 
+                ambiente y genera valor económico para las comunidades locales.
+            </p>
+        </div>
+    </section>
+
+    <!-- Productos -->
+    <section class="products" id="productos">
+        <div class="container">
+            <h2>Nuestros Filamentos Reciclados</h2>
+            <div class="product-grid">
+                
+                <!-- rPET -->
+                <div class="product-card">
+                    <div class="product-badge">Más Popular</div>
+                    <img src="https://via.placeholder.com/300x200/2ECC71/FFFFFF?text=rPET+Reciclado" alt="rPET Reciclado">
+                    <h3>rPET Filamento 3D</h3>
+                    <p class="product-description">Hecho de botellas plásticas recicladas. Fuerte, duradero y seguro para alimentos.</p>
+                    <ul class="product-features">
+                        <li>✓ Diámetro: 1.75mm</li>
+                        <li>✓ Peso: 1kg por bobina</li>
+                        <li>✓ Color: Natural transparente</li>
+                        <li>✓ Compatible con todas las impresoras 3D</li>
+                    </ul>
+                    <p class="price">$22.00 <span class="old-price">$26.50</span></p>
+                    <button class="add-to-cart" data-product="rPET Filamento 3D" data-price="22.00">
+                        <i class="fas fa-cart-plus"></i> Añadir al Carrito
+                    </button>
+                </div>
+
+                <!-- rPLA -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200/27AE60/FFFFFF?text=rPLA+Biodegradable" alt="rPLA Biodegradable">
+                    <h3>rPLA Biodegradable</h3>
+                    <p class="product-description">PLA reciclado post-industrial. 100% biodegradable y fácil de imprimir.</p>
+                    <ul class="product-features">
+                        <li>✓ Material ecológico</li>
+                        <li>✓ Baja temperatura de impresión</li>
+                        <li>✓ Acabado superficial suave</li>
+                        <li>✓ Ideal para prototipos</li>
+                    </ul>
+                    <p class="price">$20.00</p>
+                    <button class="add-to-cart" data-product="rPLA Biodegradable" data-price="20.00">
+                        <i class="fas fa-cart-plus"></i> Añadir al Carrito
+                    </button>
+                </div>
+
+                <!-- Kit Iniciación -->
+                <div class="product-card">
+                    <div class="product-badge">Oferta Especial</div>
+                    <img src="https://via.placeholder.com/300x200/A67C52/FFFFFF?text=Kit+Iniciación" alt="Kit Iniciación">
+                    <h3>Kit de Iniciación</h3>
+                    <p class="product-description">Perfecto para empezar: incluye 3 bobinas diferentes + guía de impresión</p>
+                    <ul class="product-features">
+                        <li>✓ 1x rPET (1kg)</li>
+                        <li>✓ 1x rPLA (1kg)</li>
+                        <li>✓ 1x rABS (500g)</li>
+                        <li>✓ Guía completa en español</li>
+                    </ul>
+                    <p class="price">$55.00 <span class="old-price">$66.00</span></p>
+                    <button class="add-to-cart" data-product="Kit de Iniciación" data-price="55.00">
+                        <i class="fas fa-cart-plus"></i> Añadir al Carrito
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso de Producción -->
+    <section class="process" id="proceso">
+        <div class="container">
+            <h2>Cómo Transformamos el Plástico</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-trash-alt"></i></div>
+                    <h3>1. Recolección</h3>
+                    <p>Recibimos botellas PET y plásticos reciclables de la comunidad</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-filter"></i></div>
+                    <h3>2. Clasificación</h3>
+                    <p>Seleccionamos y limpiamos cuidadosamente el material</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>3. Triturado</h3>
+                    <p>Convertimos el plástico en pequeños fragmentos uniformes</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-industry"></i></div>
+                    <h3>4. Extrusión</h3>
+                    <p>Transformamos los fragmentos en filamento continuo de 1.75mm</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-box"></i></div>
+                    <h3>5. Empaque</h3>
+                    <p>Enrollamos y empaquetamos con materiales biodegradables</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aplicaciones -->
+    <section class="applications">
+        <div class="container">
+            <h2>Aplicaciones de Nuestros Filamentos</h2>
+            <div class="apps-grid">
+                <div class="app-card">
+                    <i class="fas fa-drafting-compass"></i>
+                    <h3>Prototipos</h3>
+                    <p>Ideal para empresas y diseñadores que necesitan crear modelos funcionales</p>
+                </div>
+                <div class="app-card">
+                    <i class="fas fa-couch"></i>
+                    <h3>Productos de Consumo</h3>
+                    <p>Muebles, accesorios y electrodomésticos personalizados</p>
+                </div>
+                <div class="app-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Arquitectura</h3>
+                    <p>Maquetas y componentes para construcción sostenible</p>
+                </div>
+                <div class="app-card">
+                    <i class="fas fa-palette"></i>
+                    <h3>Arte y Diseño</h3>
+                    <p>Piezas únicas y creativas para artistas y diseñadores</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <h2>Sobre Eco Emprende Panamá</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Somos cuatro jóvenes emprendedores panameños comprometidos con el medio ambiente:</p>
+                    <ul class="team-list">
+                        <li><strong>Allison Castro</strong> - Gerente General & Marketing</li>
+                        <li><strong>Rangel Christopher</strong> - Producción & Logística</li>
+                        <li><strong>Joseph Ortiz</strong> - Tecnología & Ventas Online</li>
+                        <li><strong>Cristian Gonzales</strong> - Producción & Control de Calidad</li>
+                    </ul>
+                    <p>Nuestra sede está ubicada en Juan Pablo II, La Chorrera, donde transformamos residuos plásticos en oportunidades sostenibles.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">kg de plástico reciclado</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">clientes satisfechos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">tipos de filamentos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2>Contacto y Pedidos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> hola@ecoemprendepanama.com</p>
+                    <p><i class="fas fa-phone"></i> +507 6000-1234</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Juan Pablo II, La Chorrera, Panamá</p>
+                    
+                    <h3>Síguenos en Redes Sociales</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i> @ecoemprendepanama</a>
+                        <a href="#"><i class="fab fa-facebook"></i> Eco Emprende Panamá</a>
+                        <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp Directo</a>
+                    </div>
+                </div>
+                
+                <div class="order-form">
+                    <h3>Haz tu Pedido</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Nombre completo" required>
+                        <input type="email" placeholder="Correo electrónico" required>
+                        <input type="tel" placeholder="Teléfono" required>
+                        <select required>
+                            <option value="">Selecciona un producto</option>
+                            <option value="rPET">rPET Filamento - $22</option>
+                            <option value="rPLA">rPLA Biodegradable - $20</option>
+                            <option value="Kit">Kit de Iniciación - $55</option>
+                        </select>
+                        <input type="number" placeholder="Cantidad" min="1" required>
+                        <textarea placeholder="Mensaje adicional (opcional)"></textarea>
+                        <button type="submit">Enviar Pedido</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Eco Emprende Panamá. Todos los derechos reservados.</p>
+            <p>Transformando plástico en futuro sostenible | Hecho con ❤️ en Panamá</p>
+        </div>
+    </footer>
+
+    <!-- Carrito Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Carrito de Compras</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotal">0.00</span></strong>
+            </div>
+            <button class="checkout-btn">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

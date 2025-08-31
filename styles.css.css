@@ -1,0 +1,220 @@
+/* [Los estilos anteriores se mantienen y se añaden estos nuevos] */
+
+/* Secciones adicionales */
+.mission {
+    background: var(--verde-principal);
+    color: white;
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.mission-text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.3rem;
+    line-height: 1.8;
+}
+
+.process {
+    background: var(--gris-claro);
+    padding: 80px 5%;
+}
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.step {
+    text-align: center;
+    padding: 2rem;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.step-icon {
+    font-size: 3rem;
+    color: var(--verde-principal);
+    margin-bottom: 1rem;
+}
+
+.applications {
+    padding: 80px 5%;
+    background: white;
+}
+
+.apps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.app-card {
+    text-align: center;
+    padding: 2rem;
+    border: 2px solid var(--gris-claro);
+    border-radius: 15px;
+    transition: all 0.3s;
+}
+
+.app-card:hover {
+    border-color: var(--verde-principal);
+    transform: translateY(-5px);
+}
+
+.app-card i {
+    font-size: 3rem;
+    color: var(--verde-principal);
+    margin-bottom: 1rem;
+}
+
+.about {
+    padding: 80px 5%;
+    background: var(--gris-claro);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.team-list {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+.team-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.stat {
+    text-align: center;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--verde-principal);
+}
+
+.contact {
+    padding: 80px 5%;
+    background: white;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact-info h3 {
+    color: var(--verde-principal);
+    margin-bottom: 1rem;
+}
+
+.social-links a {
+    display: block;
+    color: #333;
+    text-decoration: none;
+    margin: 0.5rem 0;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--verde-principal);
+}
+
+.order-form {
+    background: var(--gris-claro);
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.order-form button {
+    width: 100%;
+    background: var(--verde-principal);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+/* Modal del carrito */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 500px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.checkout-btn {
+    background: var(--verde-principal);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+/* Responsive mejorado */
+@media (max-width: 768px) {
+    .about-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .process-steps {
+        grid-template-columns: 1fr;
+    }
+    
+    .apps-grid {
+        grid-template-columns: 1fr;
+    }
+}
